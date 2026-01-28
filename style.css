@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.parent {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    border: 1px solid black;
+}
+
+.parent2 {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    border: 1px solid black;
+}
+
+.judul1 {
+    background-color: white;
+    height: 70px;
+    width: 70px;
+    border: 1px solid black;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.judul2 {
+    background-color: white;
+    height: 70px;
+    width: 70px;
+    border: 1px solid black;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.judul3 {
+    background-color: white;
+    height: 70px;
+    width: 70px;
+    border: 1px solid black;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.judul1 {
+    background-color: white;
+    height: 70px;
+    width: 70px;
+    border: 1px solid black;
+}
+
+.judul2 {
+
+}
